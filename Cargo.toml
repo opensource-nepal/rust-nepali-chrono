@@ -1,0 +1,11 @@
+[package]
+name = "nepali-chrono"
+version = "0.0.0"
+edition = "2024"
+description = "nepali-chrono is a Rust package that provides chrono-like date and time functionality for the Nepali dates."
+license = "GPL-3.0"
+repository = "https://github.com/opensource-nepal/rust-nepali-chrono"
+homepage = "https://github.com/opensource-nepal/rust-nepali-chrono"
+documentation = "https://github.com/opensource-nepal/rust-nepali-chrono"
+
+[dependencies]
